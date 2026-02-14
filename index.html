@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>CodeCracker</title>
+</head>
+
+<body>
+    <h1 class="title">Crack The Code!</h1>
+    <div id="canvas-container">
+        <canvas id="canvas" width="900" height="200"></canvas>
+        <p class="firstNumber" id="firstNumber"></p>
+        <p class="secondNumber" id="secondNumber"></p>
+        <p class="thirdNumber" id="thirdNumber"></p>
+        <p class="fourthNumber" id="fourthNumber"></p>
+    </div>
+
+    <div class="dialogueBox">
+        <p class="dialogueText" id="dialogueText">Please type or create a four digit code with the following numbers:
+        </p>
+        <button class="firstButton" id="button1">1</button>
+        <button class="secondButton" id="button2">2</button>
+        <button class="thirdButton" id="button3">3</button>
+        <button class="fourthButton" id="button4">4</button>
+        <button class="fifthButton" id="button5">5</button>
+        <button class="sixthButton" id="button6">6</button>
+        <button class="seventhButton" id="button7">7</button>
+        <button class="eighthButton" id="button8">8</button>
+        <button class="ninethButton" id="button9">9</button>
+        <button class="tenthButton" id="button10">enter</button>
+        <button class="eleventhButton" id="button11">backspace</button>
+    </div>
+    <div class="correctTitle">
+        <p class="correctText">Correct Guesses</p>
+    </div>
+
+    <div class="correctCodeCounter">
+        <p class="correctCounter" id="correctCodeCounter"></p>
+    </div>
+
+    <div class="incorrectTitle">
+        <p class="incorrectText">Incorrect Guesses</p>
+    </div>
+
+    <div class="incorrectCodeCounter">
+        <p class="incorrectCounter" id="incorrectCodeCounter"></p>
+    </div>
+
+    <div class="accuracyTitle">
+        <p class="accuracyText">User Accuracy</p>
+    </div>
+
+    <div class="accuracyDiv">
+        <p class="accuracyTracker" id="accuracyTracker"></p>
+    </div>
+
+
+
+
+    <script src="script.js"></script>
+</body>
+
+</html>
